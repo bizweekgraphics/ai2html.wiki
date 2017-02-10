@@ -13,6 +13,14 @@ Characteristic | Value
 Sizes (width) | `300px`, `600px`, `768px` and `800px`
 `responsiveness` | `fixed`
 
+**wide**
+
+![Eighty Years of Major Space Launches](../raw/master/readme-assets/bbg-asiaspaceracechina-majorlaunches-wide.png)
+
+**mobile**
+
+![Eighty Years of Major Space Launches](../raw/master/readme-assets/bbg-asiaspaceracechina-majorlaunches-mobile.png)
+
 ## NYT
 
 ### Syria and Rebels Battle for Aleppo as Cease-Fire Collapses
