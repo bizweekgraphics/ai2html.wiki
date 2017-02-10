@@ -26,6 +26,20 @@ The actual artboard size is not known, but is probably 600px. The [`output`](htt
 
 Additionally, `responsiveness` is set to dynamic. It means that the ai2html divs will scale to fill the container it is placed in. In this NYT graphic, at `720px` screen width or larger, the top `<html>` tag adds a `viewport-medium` class, which applies a `display: inline-block` on the three map containers, making them appear side by side for larger screen sizes.
 
+### A Trail of Terror in Nice, Block by Block
+
+* https://www.nytimes.com/interactive/2016/07/14/world/europe/trail-of-terror-france.html
+
+Characteristic | Value
+--- | ---
+Sizes (width x height) | `12960x960px` and `8100x600px`
+
+![A Trail of Terror in Nice, Block by Block (wide)](../raw/master/readme-assets/nyt-trailterror-wide.png)
+
+![A Trail of Terror in Nice, Block by Block (base big)](../raw/master/readme-assets/nyt-trailterror-base-big.jpg)
+
+This is a cool one. It’s very very wide artboard, shown part by part using JavaScript / CSS. The base map is made in ai2html.
+
 ## WaPo
 
 ### The history of the National Mall
