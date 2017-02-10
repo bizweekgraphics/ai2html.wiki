@@ -34,11 +34,19 @@ Characteristic | Value
 Sizes (width) | `600px` and `300px`
 `responsiveness` | `fixed`
 
+**mobile**
+
 ![Voting-age population, in millions (wide)](../raw/master/readme-assets/nyt-trumpwhite-votingage-wide.png)
+
+**mobile**
 
 ![Voting-age population, in millions (mobile)](../raw/master/readme-assets/nyt-trumpwhite-votingage-mobile.png)
 
 ![Voting-age population, in millions (broken)](../raw/master/readme-assets/nyt-trumpwhite-votingage-broken.png)
+
+The last example shows what happens when the container becomes smaller than the smallest artboard. Here, the chart header isn’t inside the artboard, which is good practice, but leaves dangling text. Make sure to test most sizes... iPhone 5 is probably the smallest to support at `320px` width. But the actual container size, due to margins, relative widths (`92%`), will probably bring down the minimal supported size.
+
+Another thing to note on this example is that `responsiveness` is `fixed`. In cases of charts, it’s often preferable to use `responsiveness: fixed` in your ai2html-settings box in Illustrator if you require text to be the same size as elements on the background image (such as bars).
 
 ### Syria and Rebels Battle for Aleppo as Cease-Fire Collapses
 
