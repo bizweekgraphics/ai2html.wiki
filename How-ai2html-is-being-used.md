@@ -15,13 +15,30 @@ Sizes (width) | `300px`, `600px`, `768px` and `800px`
 
 **wide**
 
-![Eighty Years of Major Space Launches](../raw/master/readme-assets/bbg-asiaspaceracechina-majorlaunches-wide.png)
+![Eighty Years of Major Space Launches (wide)](../raw/master/readme-assets/bbg-asiaspaceracechina-majorlaunches-wide.png)
 
 **mobile**
 
-![Eighty Years of Major Space Launches](../raw/master/readme-assets/bbg-asiaspaceracechina-majorlaunches-mobile.png)
+![Eighty Years of Major Space Launches (mobile)](../raw/master/readme-assets/bbg-asiaspaceracechina-majorlaunches-mobile.png)
 
 ## NYT
+
+### Donald Trump’s Big Bet on Less Educated Whites
+
+* https://www.nytimes.com/interactive/2016/11/07/us/how-trump-can-win.html
+
+#### Voting-age population, in millions
+
+Characteristic | Value
+--- | ---
+Sizes (width) | `600px` and `300px`
+`responsiveness` | `fixed`
+
+![Voting-age population, in millions (wide)](../raw/master/readme-assets/nyt-trumpwhite-votingage-wide.png)
+
+![Voting-age population, in millions (mobile)](../raw/master/readme-assets/nyt-trumpwhite-votingage-mobile.png)
+
+![Voting-age population, in millions (broken)](../raw/master/readme-assets/nyt-trumpwhite-votingage-broken.png)
 
 ### Syria and Rebels Battle for Aleppo as Cease-Fire Collapses
 
