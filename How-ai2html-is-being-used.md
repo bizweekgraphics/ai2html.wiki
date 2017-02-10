@@ -36,9 +36,11 @@ Sizes (width x height) | `12960x960px` and `8100x600px`
 
 ![A Trail of Terror in Nice, Block by Block (wide)](../raw/master/readme-assets/nyt-trailterror-wide.png)
 
-![A Trail of Terror in Nice, Block by Block (base big)](../raw/master/readme-assets/nyt-trailterror-base-big.jpg)
-
 This is a cool one. It’s very very wide artboard, shown part by part using JavaScript / CSS. The base map is made in ai2html.
+
+This is what the base image looks like.
+
+![A Trail of Terror in Nice, Block by Block (base big)](../raw/master/readme-assets/nyt-trailterror-base-big.jpg)
 
 ## WaPo
 
