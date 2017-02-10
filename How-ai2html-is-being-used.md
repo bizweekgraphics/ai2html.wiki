@@ -105,6 +105,6 @@ Sizes (width) | ``980px` and `1180px`
 
 **mobile (non-ai2html)**
 
-![The peaks and valleys of Trump and Clinton’s support (mobile non-ai2html)](../raw/master/readme-assets/wapo-electoralmap-peaksvalleys-wide.png)
+![The peaks and valleys of Trump and Clinton’s support (mobile non-ai2html)](../raw/master/readme-assets/wapo-electoralmap-peaksvalleys-mobile.png)
 
 In this case, the creators focused on making a desktop version with the smallest artboard at minimal width of `980px`. On smaller screens, the big map of the U.S. flipped on the side was replaced with screenshots. Again, they chose to use `responsiveness: fixed`.
