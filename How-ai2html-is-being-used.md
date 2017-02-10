@@ -46,6 +46,7 @@ Additionally, `responsiveness` is set to dynamic. It means that the ai2html divs
 Characteristic | Value
 --- | ---
 Sizes (width x height) | `12960x960px` and `8100x600px`
+`responsiveness` | `fixed`
 
 ![A Trail of Terror in Nice, Block by Block (wide)](../raw/master/readme-assets/nyt-trailterror-wide.png)
 
@@ -86,3 +87,24 @@ Sizes (width) | `280px`, `600px`, `980px` and `1200px`
 **280px**
 
 ![How the area looks like now (280px)](../raw/master/readme-assets/wapo-natmall-arealooksnow-280.png)
+
+### How Trump redrew the electoral map, from sea to shining sea
+
+* https://www.washingtonpost.com/graphics/politics/2016-election/election-results-from-coast-to-coast/
+
+#### The peaks and valleys of Trump and Clinton’s support
+
+Characteristic | Value
+--- | ---
+Sizes (width) | ``980px` and `1180px`
+`responsiveness` | `fixed`
+
+**wide**
+
+![The peaks and valleys of Trump and Clinton’s support (wide)](../raw/master/readme-assets/wapo-electoralmap-peaksvalleys-wide.png)
+
+**mobile (non-ai2html)**
+
+![The peaks and valleys of Trump and Clinton’s support (mobile non-ai2html)](../raw/master/readme-assets/wapo-electoralmap-peaksvalleys-wide.png)
+
+In this case, the creators focused on making a desktop version with the smallest artboard at minimal width of `980px`. On smaller screens, the big map of the U.S. flipped on the side was replaced with screenshots. Again, they chose to use `responsiveness: fixed`.
