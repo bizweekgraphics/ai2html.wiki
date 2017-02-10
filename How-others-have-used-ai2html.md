@@ -10,7 +10,7 @@
 
 #### Defining the Mall
 
-![Defining the Mall (600px)](wapo-natmall-definingmall-600.png)
+![Defining the Mall (600px)](../../raw/master/readme-assets/wapo-natmall-definingmall-600.png)
 
 Characteristic | Value
 --- | ---
@@ -19,9 +19,9 @@ Responsiveness | `fixed`
 
 #### How the area looked in 1940
 
-![How the area looks like now (1200px)](readme-assets/wapo-natmall-arealooksnow-1200.png)
+![How the area looks like now (1200px)](../../raw/master/readme-assets/wapo-natmall-arealooksnow-1200.png)
 
-![How the area looks like now (280px)](readme-assets/wapo-natmall-arealooksnow-280.png)
+![How the area looks like now (280px)](../../raw/master/readme-assets/wapo-natmall-arealooksnow-280.png)
 
 Characteristic | Value
 --- | ---
