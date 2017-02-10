@@ -2,6 +2,30 @@
 
 ## NYT
 
+### Syria and Rebels Battle for Aleppo as Cease-Fire Collapses
+
+* https://www.nytimes.com/interactive/2015/09/30/world/middleeast/syria-control-map-isis-rebels-airstrikes.html
+
+#### Where Syria’s Civil War Is Intensifying
+
+Characteristic | Value
+--- | ---
+Sizes (width) | `600px`
+`responsiveness` | `dynamic`
+`output` | `multiple-files`
+
+The actual artboard size is not known, but is probably 600px. The [`output`](http://ai2html.org/#ai2html-settings) is probably in `multiple-files` mode. This is when each artboard is written to separate files. You must then write custom layout HTML to arrange containers differently based on screen width or parent container width.
+
+**wide**
+
+![Where Syria’s Civil War Is Intensifying (wide)](../raw/master/readme-assets/nyt-syriacontrol-eventsnusra-wide.png)
+
+**mobile**
+
+![Where Syria’s Civil War Is Intensifying (mobile)](../raw/master/readme-assets/nyt-syriacontrol-eventsnusra-mobile.png)
+
+Additionally, `responsiveness` is set to dynamic. It means that the ai2html divs will scale to fill the container it is placed in. In this NYT graphic, at `720px` screen width or larger, the top `<html>` tag adds a `viewport-medium` class, which applies a `display: inline-block` on the three map containers, making them appear side by side for larger screen sizes.
+
 ## WaPo
 
 ### The history of the National Mall
@@ -13,7 +37,7 @@
 Characteristic | Value
 --- | ---
 Sizes (width) | `280px` and `600px`
-Responsiveness | `fixed`
+`responsiveness` | `fixed`
 
 **600px**
 
@@ -24,7 +48,7 @@ Responsiveness | `fixed`
 Characteristic | Value
 --- | ---
 Sizes (width) | `280px`, `600px`, `980px` and `1200px`
-Responsiveness | `fixed`
+`responsiveness` | `fixed`
 
 **1200px**
 
