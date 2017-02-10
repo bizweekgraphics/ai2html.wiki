@@ -39,6 +39,10 @@ Characteristic | Value
 Sizes (width) | `280px` and `600px`
 `responsiveness` | `fixed`
 
+**600px**
+
+![Defining the Mall (600px)](../raw/master/readme-assets/wapo-natmall-definingmall-600.png)
+
 #### How the area looks now
 
 Characteristic | Value
@@ -49,10 +53,6 @@ Sizes (width) | `280px`, `600px`, `980px` and `1200px`
 **1200px**
 
 ![How the area looks like now (1200px)](../raw/master/readme-assets/wapo-natmall-arealooksnow-1200.png)
-
-**600px**
-
-![Defining the Mall (600px)](../raw/master/readme-assets/wapo-natmall-definingmall-600.png)
 
 **280px**
 
