@@ -6,9 +6,11 @@
 
 ### The history of the National Mall
 
-* URL: https://www.washingtonpost.com/graphics/lifestyle/the-evolution-of-the-national-mall/
+* https://www.washingtonpost.com/graphics/lifestyle/the-evolution-of-the-national-mall/
 
 #### Defining the Mall
+
+![Defining the Mall (600px)](wapo-natmall-definingmall-600.png)
 
 Characteristic | Value
 --- | ---
@@ -16,6 +18,10 @@ Sizes (width) | `280px` and `600px`
 Responsiveness | `fixed`
 
 #### How the area looked in 1940
+
+![How the area looks like now (1200px)](readme-assets/wapo-natmall-arealooksnow-1200.png)
+
+![How the area looks like now (280px)](readme-assets/wapo-natmall-arealooksnow-280.png)
 
 Characteristic | Value
 --- | ---
