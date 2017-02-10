@@ -1,5 +1,18 @@
 # Media
 
+## BBG
+
+### Asia Space Race: China
+
+* https://www.bloomberg.com/graphics/2016-asia-space-race/china.html
+
+#### Eighty Years of Major Space Launches
+
+Characteristic | Value
+--- | ---
+Sizes (width) | `300px`, `600px`, `768px` and `800px`
+`responsiveness` | `fixed`
+
 ## NYT
 
 ### Syria and Rebels Battle for Aleppo as Cease-Fire Collapses
