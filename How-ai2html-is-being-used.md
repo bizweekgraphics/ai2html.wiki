@@ -22,7 +22,7 @@ Characteristic | Value
 Sizes (width) | `294px`, `540px`
 `responsiveness` | `fixed`
 
-This example is for the three small Germany maps at the bottom, which are three separate AI files. It shows how you can just make two smaller artboards and use CSS to manipulate container sizes at varying viewport size (with media queries).
+This example is for the three small Germany maps at the bottom, which are three separate AI files. It shows how you can just make two smaller artboards and use CSS to manipulate the size of the ai2html containers based on the viewport size (with [CSS media queries](https://developer.mozilla.org/en-US/docs/Web/CSS/Media_Queries/Using_media_queries)).
 
 When the viewport is wider than `880px` (which is the copy width breakpoint), the three maps appear next to each other. The parent container for the three is given `display: flex`, and the children (the ai2html graphics) all have a width of `300px` specified by CSS.
 
