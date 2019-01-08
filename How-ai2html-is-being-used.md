@@ -13,6 +13,25 @@ Sizes (width) | `294px`, `540px`, `740px` and `1160px`
 
 The animated flooding maps of Wilmington, New Haven and New York are in fact groups of five ai2html graphics. The first is `position: static`, while the other four are `position: absolute`. Then, some slideshow code (with a `setInterval()`) cycles display between the ai2html graphics.
 
+### Germany Post-Election Analysis
+
+* https://www.bloomberg.com/graphics/2017-germany-post-election-analysis/
+
+Characteristic | Value
+--- | ---
+Sizes (width) | `294px`, `540px`
+`responsiveness` | `fixed`
+
+This example is for the three small Germany maps at the bottom, which are three separate AI files. It shows how you can just make two smaller artboards and use CSS to manipulate container sizes at varying viewport size (with media queries).
+
+When the viewport is wider than `880px` (which is the copy width breakpoint), the three maps appear next to each other. The parent container for the three is given `display: flex`, and the children (the ai2html graphics) all have a width of `300px` specified by CSS.
+
+In the intermediate viewport size, below `880px`, the parent container is no longer flex, and the ai2html graphics containers fill width at 100%, effectively showing the next artboard that can fill that space, which is the `540px` one.
+
+At smaller viewports again, when there’s not enough space for the `540px`, the `294px` will be seen again.
+
+Other graphics in this page also make use of CSS to resize the ai2html containers (alongside d3-based graphics).
+
 ### Asia Space Race: China
 
 * https://www.bloomberg.com/graphics/2016-asia-space-race/china.html
