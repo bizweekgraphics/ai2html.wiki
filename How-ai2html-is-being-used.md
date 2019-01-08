@@ -2,6 +2,17 @@
 
 ## BBG
 
+### Amtrak Rising Waters
+
+* https://www.bloomberg.com/graphics/2018-amtrak-sea-level/
+
+Characteristic | Value
+--- | ---
+Sizes (width) | `294px`, `540px`, `740px` and `1160px`
+`responsiveness` | `fixed`
+
+The animated flooding maps of Wilmington, New Haven and New York are in fact groups of five ai2html graphics. The first is `position: static`, while the other four are `position: absolute`. Then, some slideshow code (with a `setInterval()`) cycles display between the ai2html graphics.
+
 ### Asia Space Race: China
 
 * https://www.bloomberg.com/graphics/2016-asia-space-race/china.html
